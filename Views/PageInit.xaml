@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Examen1PEM2.Views.PageInit"
+             Title="Registro de Empleados"
+             BackgroundColor="#F4F6FA">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Border
+                WidthRequest="200"
+                HeightRequest="200"
+                HorizontalOptions="Center"
+                Stroke="Black"
+                StrokeThickness="1"
+                BackgroundColor="Transparent"
+                StrokeShape="RoundRectangle 10">
+
+                <Image x:Name="imgFoto"
+                       Aspect="AspectFill"/>
+            </Border>
+
+            <Button x:Name="btnFoto"
+                    Text="Tomar Foto"
+                    Clicked="btnFoto_Clicked"
+                    BackgroundColor="#512BD4"
+                    TextColor="White"
+                    CornerRadius="10"/>
+
+            <Entry x:Name="txtNombre" 
+                   Placeholder="Nombre del Empleado" 
+                   TextColor="#1A237E"
+                   PlaceholderColor="Black"
+                   HeightRequest="50"/>
+
+            <Label Text="Fecha de Ingreso:"
+                   FontAttributes="Bold"
+                   TextColor="#1A237E"/>
+            <DatePicker x:Name="dtpFechaIngreso"
+                        Format="dd/MM/yyyy"
+                        TextColor="#1A237E"
+                        BackgroundColor="Transparent"/>
+
+            <Entry x:Name="txtPuesto"
+                   Placeholder="Puesto del Empleado"
+                   TextColor="#1A237E"
+                     PlaceholderColor="Black"
+                   HeightRequest="50"/>
+
+            <Entry x:Name="txtCorreo"
+                   Placeholder="Correo"
+                   Keyboard="Email"
+                   TextColor="#1A237E"
+                   PlaceholderColor="Black"
+                   HeightRequest="50"/>
+
+            <Button x:Name="btnGuardar"
+                    Text="Guardar Empleado"
+                    Clicked="btnGuardar_Clicked"
+                    BackgroundColor="#388E3C"
+                    TextColor="White"
+                    CornerRadius="12"
+                    HeightRequest="50"
+                    FontAttributes="Bold"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
+
